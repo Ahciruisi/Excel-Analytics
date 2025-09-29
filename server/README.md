@@ -1,0 +1,1 @@
+Make sure to copy the .env.example file into a .env file and use real values in it.

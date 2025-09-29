@@ -1,0 +1,13 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+
+# Build artefacts
+/dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+.log
